@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário HTML/CSS</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h1>Formulário da canditaçao </h1>
+    <form>
+        <label>Nome da candidata:</label>
+        <input type="text" placeholder="Digite seu nome">
+        <br><br>
+        <label>E-mail da candidata:</label>
+        <input type="email" placeholder="Digite seu email">
+        <br><br>
+        <label>Senha da candidata:</label>
+        <input type="password" placeholder="Digite seu senha">
+        <br><br>
+        <hr>
+        <h2>Qual canditada você prefere:</h2>
+        <input type="radio" name="Linguagem" value="php">
+        <label>Roberta</label>
+        <br><br>
+        <input type="radio" name="Linguagem" value="java">
+        <label>isabelle</label>
+        <br><br>
+        <input type="radio" name="Linguagem" value="dados">
+        <label>Eduarda</label>
+        <br><br>
+        <hr>
+        <h2>Qual vice vice vc prefere ?</h2>
+        <input type="checkbox" name="disciplina1" value="pweb">
+        <label>China</label>
+        <br><br>
+        <input type="checkbox" name="disciplina2" value="banco">
+        <label>Estados unidos</label>
+        <br><br>
+        <input type="checkbox" name="disciplina3" value="redes">
+        <label>chile</label>
+        <br><br>
+        <hr>
+        <h2>O que você acha da candidata?</h2>
+        <select name="opniao">
+        <option selected disabled value="">Escolha uma opção</option>
+        <option value="exelente">exelente</option>
+        <option value="satisfeito">satisfeito</option>
+        <option value="bom">bom</option>
+        <option value="ruim">ruim</option>
+        <option value="pessimo">pessimo</option>
+        </select>
+        <hr>
+        <h2>Digite uma mensagem para melhorar a comunidade:</h2>
+        <textarea placeholder="Digite sua mensagem aqui" rows="15" cols="55px"></textarea>
+        <br>
+        <input type="submit">
+
+    </form>
+    
+</body>
+</html>
